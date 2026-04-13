@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Lato:wght@300;400&display=swap');
+
+:root {
+    --rose: #f7c5d5;
+    --bleu: #1a2a4a;
+    --rose-mid: #e8a0b8;
+    --bleu-mid: #2e4a7a;
+    --blanc: #fff8fb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--rose) 0%, #c9d8f0 50%, var(--bleu) 100%);
+    font-family: 'Lato', sans-serif;
+    color: var(--bleu);
+}
+
+/* NAV */
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+}
+
+ul li a {
+    text-decoration: none;
+    color: var(--bleu);
+    font-weight: 400;
+    font-size: 1rem;
+    padding: 8px 22px;
+    border-radius: 30px;
+    border: 2px solid var(--bleu);
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+ul li a:hover {
+    background: var(--bleu);
+    color: var(--blanc);
+}
+
+/* TITRE */
+h1 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 2.4rem;
+    margin: 40px auto 10px;
+    color: var(--bleu);
+    text-shadow: 0 2px 8px rgba(255,255,255,0.5);
+}
+
+/* CONTENU */
+p {
+    max-width: 680px;
+    margin: 30px auto;
+    padding: 30px 36px;
+    background: rgba(255,255,255,0.45);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.6);
+    box-shadow: 0 8px 32px rgba(26,42,74,0.12);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    text-align: justify;
+    color: var(--bleu);
+}
+
+a {
+    color: var(--bleu-mid);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* IMAGE */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(26,42,74,0.2);
+    border: 3px solid rgba(255,255,255,0.6);
+}
+
+/* IFRAME */
+iframe {
+    display: block;
+    margin: 20px auto 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(26,42,74,0.2);
+    border: 3px solid rgba(255,255,255,0.5);
+}
